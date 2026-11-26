@@ -61,6 +61,10 @@ Most of the repositories are in Finnish, as the courses are primarily taught in 
 
     The purpose of this exercise is to write your first tests using the Playwright tool. You will test the functionalities of a simple website, such as logging in and registering. The goals are to learn how to perform operations like entering text and clicking buttons, as well as checking results.
 
+* https://github.com/testiautomaatio/ci-exercise
+
+    In this exercise, you will create a GitHub actions workflow and implement REST api tests against a given API with the tools of your choice.
+
 * https://github.com/testiautomaatio/interaction-playground-tests
 
     In this exercise, you will continue practicing with Playwright and test the functionalities of a website. The focus is on locating different types of elements and interacting with them, such as text fields, buttons, and error messages.
@@ -169,3 +173,14 @@ Most of the repositories are in Finnish, as the courses are primarily taught in 
 * https://github.com/python-ohjelmointi/harjoituskoe
 
     This repository contains a set of exercises for practicing Python programming to prepare for a course exam. The exercises can be automatically tested using doctests, which are included in the code files.
+
+
+## Autograding tools
+
+* https://github.com/ohjelmistokehitys/autograder
+
+    A GitHub actions workflow and an NPM package that allows command-based autograding against student solutions. Commands typically execute unit tests with any programming language, but they can also verify results in more creative ways.
+
+* https://github.com/ohjelmointi2/grading-action
+
+    GitHub Actions action for grading an exercise repository. This version of autograding is very straightforward and consists only of a singe bash script.
